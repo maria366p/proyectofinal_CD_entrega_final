@@ -78,4 +78,4 @@ Python 3.13. Notebooks: pandas, numpy, matplotlib, seaborn, scipy, statsmodels, 
 
 Cambiamos los proveedores por seudonimos (`PROV_xxxx`) y quitamos los datos personales. Ademas, la API y el dashboard del repo funcionan con datos sinteticos (`DEMO_xxx`), que se generan en el notebook 05.
 
-Video de la entrega final: [enlace a YouTube]
+Video de la entrega final: https://youtu.be/MolzQ8go1mU
